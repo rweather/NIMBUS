@@ -13,6 +13,13 @@ valid instructions.
 There is a single writable memory location called the "store" at address 15.
 All other addresses refer to read-only program memory.
 
+## Example Program
+
+The following example comes from David G. Wong's paper on the NIMBUS.
+It plays a simple game of NIM:
+
+<img src="../images/nim-program.png" width="860"/>
+
 ## 0000 - INPUT
 
 Illuminates the Z1 light and stops the computer so that the user may
@@ -71,7 +78,7 @@ accumulator is zero.
 
 ## 1011 - Illegal Instruction
 
-TODO
+???
 
 ## 1100 - ACCUMULATE IN STORE
 
